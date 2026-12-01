@@ -1,1 +1,2 @@
 # car-dealership-sales-analysis
+Exploratory data analysis in Python (pandas, seaborn, matplotlib) of a course dataset on a car dealership: a catalogue of 205 vehicle models and 5,000 sales transactions from March–May 2026. I cleaned and typed the data, summarized and visualized both datasets, and merged them by manufacturer to examine how catalogue size relates to units sold, how weekly revenue developed, and which specifications correlate most with price. I finished by building a custom metric, revenue per highway MPG, to rank manufacturers.
